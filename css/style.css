@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #420d7a;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: darkslateblue;
+}
+
+
+
+nav {
+    display: flex;
+    /* um do lado do outro (coluna ou "lista", para linha) */
+    justify-content: space-between;
+    /* mover ao canto da direita */
+    font-size: 2rem;
+    /* aumentar tamanho da fonte*/
+    color: #ffffff;
+    /* dar cor ao titulo*/
+    padding: 20px;
+    /* aumentar tamanho da cor ao redor do titulo*/
+    align-items: center;
+    /* alinhar os elementosna vertical*/
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    /* remover as "bolinhas" das opções */
+    gap: 30px;
+    /* dar espaço aos elementos (ex: sobrecontatos, para sobre contatos.)*/
+}
+
+.ul2 {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    color: coral;
+}
+
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.texto {
+    padding: 30px;
+    margin-right: 900px;
+   
+}
+
+.texto h1 {
+    font-size: 5rem;
+    color: coral;
+    align-items: center;
+}
+
+.texto p {
+    font-size: 1.5rem;
+    color: #ffffff;
+}
+
+.imagemfundo img{
+    width: 50vw;
+    /* mudar tamanho da imagem*/
+    justify-content: space-between;
+}
+
+.logo img{
+    width: 5vw;
+    font-size: 15px
+}
+
+.logo{
+    display: flex;
+    font-size: 15px;
+    align-items: center;
+}
+
+.playstore img{
+    padding-top: 5cm;
+
+}
+
+.app img{
+    padding-top: cm;
+   
+}
+h1{
+    padding-left: 15px;
+}
+
+.partefinal{
+    padding-top: 150px;
+    color: #ffffff;
+}
+
+.partefinal img{
+    background-color: #ffffff;
+}
